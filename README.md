@@ -28,8 +28,8 @@ source and tracks individual candidate pipeline status.
 <img width="1207" height="673" alt="page2_interviews" src="https://github.com/user-attachments/assets/b28becab-49b5-4b90-a834-ce98b1c995a6" />
 
 
-### Page 3 — Recruiter Performance *(original analysis)*
-Built independently to answer: which recruiter delivers 
+### Page 3 — Recruiter Performance 
+Built to answer: which recruiter delivers 
 results, which candidate source converts best, and how 
 workload was distributed over time.
 
